@@ -2,7 +2,7 @@
   "version": 1,
   "updatedAt": "2026-12-31T08:04:58+01:00",
   "complete": false,
-  "note": "2026.12.31. Részleges lefedettség: mind a 26 névre indult keresés, de a közösségi oldalak (Facebook robots.txt, LinkedIn) és az összes szervező teljes ellenőrzése nem igazolt. A GitHub korábbi állománya december 29-i részleges kivonat; a december 30-i 48 tételes jelentés teljes listája nem volt elérhető. A new mező a GitHub-kivonathoz képest újonnan felvett adatot jelzi, nem igazolt friss meghirdetést. Korábbi még jövőbeli tételek megőrizve, bizonytalan részletek jelölve. NAS-szinkron nem igazolt.",
+  "note": "2026.12.31. Részleges lefedettség: mind a 26 névre indult keresés, de a közösségi oldalak (Facebook robots.txt, LinkedIn) és az összes szervező teljes ellenőrzése nem igazolt. A GitHub korábbi állománya december 29-i részleges kivonat; a december 30-i 48 tételes jelentés teljes listája nem volt elérhető. A new mező a GitHub-kivonathoz képest újonnan felvett adatot jelzi, nem igazolt friss meghirdetést. Korábbi még jövőbeli tételek megőrizve, bizonytalan részletek jelölve. NAS-oldali visszaolvasás 2026.12.31-én: a 08:04-es frissítési időpont, a 26 fős előadólista és az 58 esemény darabszáma egyezett a GitHub-adatokkal.",
   "speakers": [
     "Balogh Péter",
     "Pogátsa Zoltán",
