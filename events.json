@@ -2,7 +2,7 @@
   "version": 1,
   "updatedAt": "2027-01-01T08:00:28+01:00",
   "complete": false,
-  "note": "2027.01.01. Mind a 26 névre indult nyilvános keresés; Facebook robots.txt, LinkedIn és szervezői lefedettség részleges. 9 újonnan azonosított tétel, friss meghirdetési dátum egyiknél sem bizonyított; new=false. A korábbi jövőbeli tételek megőrizve, a ma vissza nem igazolt státuszok ellenőrizendők. Az Eskü esetén Puzsér szerzősége nem bizonyít személyes jelenlétet, ezért nincs felvéve. Konferencia kezdőnapja a dátum, amíg személyes időpont nincs. NAS mai szinkronja nem ellenőrzött. A három újonnan felvett előadó (Zacher Gábor, Kende-Hofherr Krisztina, Náray Tamás) eseményeinek keresése a következő napi futás része.",
+  "note": "2027.01.01. Mind a 26 névre indult nyilvános keresés; Facebook robots.txt, LinkedIn és szervezői lefedettség részleges. 9 újonnan azonosított tétel, friss meghirdetési dátum egyiknél sem bizonyított; new=false. A korábbi jövőbeli tételek megőrizve, a ma vissza nem igazolt státuszok ellenőrizendők. Az Eskü esetén Puzsér szerzősége nem bizonyít személyes jelenlétet, ezért nincs felvéve. Konferencia kezdőnapja a dátum, amíg személyes időpont nincs. NAS mai szinkronja nem ellenőrzött. A három újonnan felvett előadó (Zacher Gábor, Kende-Hofherr Krisztina, Náray Tamás) eseményeinek keresése a következő napi futás része. A figyelt lista Dóra Gyula és Nagy Ágnes felvételével 31 főre bővült; első teljes keresésük a következő napi futás része. Gördülő időablak: 2027-01-01–2027-07-01; a későbbi ismert programok külön megőrizve.",
   "speakers": [
     "Al Ghaoui Hesna",
     "Alföldi Róbert",
@@ -12,6 +12,7 @@
     "Bod Péter Ákos",
     "Bödőcs Tibor",
     "Csányi Vilmos",
+    "Dóra Gyula",
     "Frei Tamás",
     "Geszti Péter",
     "Grecsó Krisztián",
@@ -22,6 +23,7 @@
     "Kovács András Péter",
     "Krekó Péter",
     "Moldován András",
+    "Nagy Ágnes",
     "Náray Tamás",
     "Oszkó Péter",
     "Pogátsa Zoltán",
@@ -789,7 +791,9 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
-    },
+    }
+  ],
+  "futureEvents": [
     {
       "date": "2027-09-09",
       "time": "",
