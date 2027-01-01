@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:04:58+01:00",
+  "updatedAt": "2027-01-01T08:00:28+01:00",
   "complete": false,
-  "note": "2026.12.31. Részleges lefedettség: mind a 26 névre indult keresés, de a közösségi oldalak (Facebook robots.txt, LinkedIn) és az összes szervező teljes ellenőrzése nem igazolt. A GitHub korábbi állománya december 29-i részleges kivonat; a december 30-i 48 tételes jelentés teljes listája nem volt elérhető. A new mező a GitHub-kivonathoz képest újonnan felvett adatot jelzi, nem igazolt friss meghirdetést. Korábbi még jövőbeli tételek megőrizve, bizonytalan részletek jelölve. NAS-oldali visszaolvasás 2026.12.31-én: a 08:04-es frissítési időpont, a 26 fős előadólista és az 58 esemény darabszáma egyezett a GitHub-adatokkal.",
+  "note": "2027.01.01. Mind a 26 névre indult nyilvános keresés; Facebook robots.txt, LinkedIn és szervezői lefedettség részleges. 9 újonnan azonosított tétel, friss meghirdetési dátum egyiknél sem bizonyított; new=false. A korábbi jövőbeli tételek megőrizve, a ma vissza nem igazolt státuszok ellenőrizendők. Az Eskü esetén Puzsér szerzősége nem bizonyít személyes jelenlétet, ezért nincs felvéve. Konferencia kezdőnapja a dátum, amíg személyes időpont nincs. NAS mai szinkronja nem ellenőrzött.",
   "speakers": [
     "Balogh Péter",
     "Pogátsa Zoltán",
@@ -32,17 +32,6 @@
     "Balogh Levente"
   ],
   "events": [
-    {
-      "date": "2026-12-31",
-      "time": "13:00",
-      "speaker": "Kovács András Péter",
-      "title": "Szilveszteri Duma Aktuál",
-      "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
-      "price": "Dinamikus ár",
-      "url": "https://dumaszinhaz.hu/fellepok/kovacs-andras-peter/",
-      "status": "meghirdetve",
-      "new": false
-    },
     {
       "date": "2027-01-01",
       "time": "20:00",
@@ -95,11 +84,11 @@
       "speaker": "Kovács András Péter",
       "title": "Add tovább!",
       "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
-      "price": "Teltház",
+      "price": "Dinamikus ár",
       "url": "https://dumaszinhaz.hu/eloadasok/add-tovabb-kovacs-andras-peter-onallo-estje-elozenekar-feher-boldizsar-2027-01-06-1930",
-      "status": "teltház",
+      "status": "meghirdetve",
       "new": false,
-      "note": "A Dumaszínház fellépőoldala szerint minden jegy elkelt."
+      "note": "A mai hivatalos adatlap újra jegyvásárlást kínál; konkrét szabad hely nem igazolt."
     },
     {
       "date": "2027-01-07",
@@ -156,7 +145,7 @@
       "url": "https://funcode.hu/hu/event/6437-a-pokol-elovilaga-filmvetites-es-beszelgetes",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "Ellenőrizendő szereplés"
+      "note": "Ellenőrizendő szereplés Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: ellenőrizendő"
     },
     {
       "date": "2027-01-11",
@@ -165,10 +154,10 @@
       "title": "A Hét Mesterlövésze – Moziklub",
       "venue": "Budapest, Inga Kultúrkávézó, Tűzoltó u. 2.",
       "price": "4 297 Ft-tól",
-      "url": "https://funcode.hu/hu/event/6405-a-het-mesterlovesze-moziklub",
-      "status": "ellenőrizendő",
+      "url": "https://yondernite.com/esemeny/a-het-mesterlovesze-moziklub-2027-01-11",
+      "status": "meghirdetve",
       "new": false,
-      "note": "A vetítés időpontja igazolt, Puzsér személyes szereplése nem szerepel név szerint."
+      "note": "A Yondernite közreműködőként név szerint feltünteti Puzsér Róbertet."
     },
     {
       "date": "2027-01-12",
@@ -203,7 +192,7 @@
       "url": "https://funcode.hu/hu/event/6512-apu-azert-iszik-mert-te-sirsz",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "Ellenőrizendő szereplés"
+      "note": "Ellenőrizendő szereplés Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: ellenőrizendő"
     },
     {
       "date": "2027-01-14",
@@ -224,9 +213,9 @@
       "venue": "Budapest, Átrium, Margit körút 55.",
       "price": "Teltház",
       "url": "https://atrium.hu/hu/eloadas/kariko",
-      "status": "teltház",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "Teltház"
+      "note": "Teltház Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: teltház"
     },
     {
       "date": "2027-01-14",
@@ -247,8 +236,9 @@
       "venue": "Debrecen, VOKE, Faraktár u. 67.",
       "price": "10 589 Ft-tól (korábbi adat)",
       "url": "https://jegy.link/legy-a-legjobb-onmagad-debrecen-270115",
-      "status": "meghirdetve",
-      "new": false
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-01-15",
@@ -291,9 +281,9 @@
       "venue": "Budapest, Átrium, Margit körút 55.",
       "price": "Teltház",
       "url": "https://atrium.hu/hu/eloadas/kariko",
-      "status": "teltház",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "Teltház"
+      "note": "Teltház Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: teltház"
     },
     {
       "date": "2027-01-20",
@@ -303,8 +293,9 @@
       "venue": "Szeged, IH Rendezvényközpont",
       "price": "8 000–10 900 Ft (korábbi adat)",
       "url": "https://www.ihrendezvenykozpont.hu/programok/gasztrotalkshow-alfoldi-roberttel-es-stohl-andrassal-ih-szeged.html",
-      "status": "meghirdetve",
-      "new": false
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-01-21",
@@ -327,7 +318,7 @@
       "price": "Dinamikus ár",
       "url": "https://dumaszinhaz.hu/eloadasok?actor=3",
       "status": "meghirdetve",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -349,9 +340,9 @@
       "venue": "Budapest, Átrium, Margit körút 55.",
       "price": "Teltház",
       "url": "https://atrium.hu/hu/eloadas/kariko",
-      "status": "teltház",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "Teltház"
+      "note": "Teltház Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: teltház"
     },
     {
       "date": "2027-01-24",
@@ -362,7 +353,7 @@
       "price": "Dinamikus ár",
       "url": "https://dumaszinhaz.hu/eloadasok?actor=3",
       "status": "meghirdetve",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -375,7 +366,7 @@
       "url": "https://shop.uni-pannon.hu/kepzesek/",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "Korábbi jelentés alapján január 25.; a szervező aktuális oldalán a képzés és január 22-i jelentkezési határidő látható, az előadó és pontos kezdés nem igazolt."
+      "note": "Korábbi jelentés alapján január 25.; a szervező aktuális oldalán a képzés és január 22-i jelentkezési határidő látható, az előadó és pontos kezdés nem igazolt. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: ellenőrizendő"
     },
     {
       "date": "2027-01-25",
@@ -396,9 +387,9 @@
       "venue": "Budapest, STRT Oktatóterem, Lövőház u. 39. (hibrid)",
       "price": "139 900 Ft + áfa",
       "url": "https://strtakademia.hu/tanfolyamok/ai-vezetoknek-tanfolyam/",
-      "status": "meghirdetve",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel."
+      "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-01-26",
@@ -410,7 +401,7 @@
       "url": "https://programradar.hu/e/ca56bdaf20d87609",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "A Programradar megerősíti a napot, elsődleges forrás, pontos helyszín, kezdés és ár nem igazolt."
+      "note": "A Programradar megerősíti a napot, elsődleges forrás, pontos helyszín, kezdés és ár nem igazolt. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: ellenőrizendő"
     },
     {
       "date": "2027-01-27",
@@ -432,8 +423,21 @@
       "venue": "Veszprém, Agóra",
       "price": "Nem ismert",
       "url": "https://yondernite.com/esemeny/legy-a-legjobb-onmagad-veszprem-moldovan-andras-2027-01-27",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "17:00",
+      "speaker": "Grecsó Krisztián",
+      "title": "Üzenetek a múltból – irodalmi est",
+      "venue": "Budapest, Néprajzi Múzeum, Damjanich utcai aula, Dózsa György út 35.",
+      "price": "Nem ismert",
+      "url": "https://neprajz.hu/programok/eloadasok-kerekasztal-beszelgetesek/2026/uzenetek-a-multbol.html",
       "status": "meghirdetve",
-      "new": false
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
       "date": "2027-01-28",
@@ -443,9 +447,9 @@
       "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
       "price": "Dinamikus ár",
       "url": "https://dumaszinhaz.hu/eloadasok?actor=3",
-      "status": "meghirdetve",
-      "new": true,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-01-28",
@@ -455,9 +459,9 @@
       "venue": "Szombathely, Művészeti Népfőiskola, Ady Endre tér 5.",
       "price": "10 589 Ft-tól (korábbi adat)",
       "url": "https://jegy.link/legy-a-legjobb-onmagad-szombathely-270128",
-      "status": "meghirdetve",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "Időpont és helyszín ellenőrizve, ár korábbi adat."
+      "note": "Időpont és helyszín ellenőrizve, ár korábbi adat. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-02-01",
@@ -467,9 +471,9 @@
       "venue": "Budapest, Átrium, Margit körút 55.",
       "price": "Nem ismert",
       "url": "https://atrium.hu/hu/eloadas/kariko",
-      "status": "meghirdetve",
-      "new": true,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-02-02",
@@ -480,7 +484,7 @@
       "price": "Nem ismert",
       "url": "https://www.pecsikult.hu/events/legy-a-legjobb-onmagad-moldovan-andras/",
       "status": "meghirdetve",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -492,7 +496,7 @@
       "price": "Teltház",
       "url": "https://m.dumaszinhaz.hu/eloadasok/innen-mar-csak-gurulunk-bodocs-tibor-onallo-estje-elozenekar-toth-edu-2027-02-02-1930",
       "status": "teltház",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -504,7 +508,7 @@
       "price": "4 000 Ft",
       "url": "https://csokonai15.hu/esemenyek/hataratlepesek-kepes-andras/",
       "status": "meghirdetve",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -516,8 +520,8 @@
       "price": "Nem ismert",
       "url": "https://szegedtourism.hu/hu/esemeny/legy-a-legjobb-onmagad-moldovan-andras-eloadasa/",
       "status": "ellenőrizendő",
-      "new": true,
-      "note": "Az Agóra is listázza; a Tourinform IH helyszínt ír. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "new": false,
+      "note": "Az Agóra is listázza; a Tourinform IH helyszínt ír. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: ellenőrizendő"
     },
     {
       "date": "2027-02-12",
@@ -528,7 +532,7 @@
       "price": "5 000–10 900 Ft (dinamikus)",
       "url": "https://mupa.hu/program/irodalom-film-kiallitas/a-figyelem-valsaga-2027-02-12_19-00-fesztivalszinhaz",
       "status": "meghirdetve",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -540,7 +544,7 @@
       "price": "Nem ismert",
       "url": "https://agoraszeged.hu/programok/programok-az-agoraban/udvaros-dorottya-estje.html",
       "status": "meghirdetve",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -551,9 +555,21 @@
       "venue": "Budapest, Átrium, Margit körút 55.",
       "price": "Nem ismert",
       "url": "https://atrium.hu/hu/eloadas/kariko",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-02-23",
+      "time": "19:00",
+      "speaker": "Pogátsa Zoltán",
+      "title": "Fejlesztőállamok modellje",
+      "venue": "Budapest, Aranytíz Kultúrház",
+      "price": "Nem ismert",
+      "url": "https://www.tudomanyosstandup.hu/video/pogatsa_zoltan_fejlesztoallamok_modellje_budapest_aranytiz",
       "status": "meghirdetve",
-      "new": true,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
       "date": "2027-02-24",
@@ -563,9 +579,9 @@
       "venue": "Budapest, Corvin Mozi",
       "price": "Nem ismert",
       "url": "https://artmozi.hu/filmek/legy-legjobb-onmagad-moldovan-andras-eloadasa-budapesten",
-      "status": "meghirdetve",
-      "new": true,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-02-25",
@@ -576,7 +592,7 @@
       "price": "Teltház",
       "url": "https://baratsagkk.hu/programok/szinhaz/bod-cs-tibor-innen-mar-csak-gurulunk-telthaz?s=akadalymentes",
       "status": "teltház",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -587,9 +603,9 @@
       "venue": "Dunaharaszti, József Attila Művelődési Ház, Táncsics Mihály u. 2.",
       "price": "Nem ismert",
       "url": "https://kulttura.hu/varosok/dunaharaszti",
-      "status": "meghirdetve",
-      "new": true,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
       "date": "2027-02-25",
@@ -600,8 +616,20 @@
       "price": "Teltház",
       "url": "https://baratsagkk.hu/programok/szinhaz/bod-cs-tibor-innen-mar-csak-gurulunk-telthaz?s=akadalymentes",
       "status": "teltház",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-03-04",
+      "time": "19:00",
+      "speaker": "Kepes András",
+      "title": "Igazad van!",
+      "venue": "Ajka, Nagy László Művelődési Központ",
+      "price": "Nem ismert",
+      "url": "https://tudomanyosstandup.hu/video/kepes-andras-igazad-van-ajka",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
       "date": "2027-03-11",
@@ -611,9 +639,21 @@
       "venue": "Baja, Városi Színházterem",
       "price": "Nem ismert",
       "url": "https://www.bacskaimuvelodesikozpont.hu/kepes-andras-igazad-van/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-03-12",
+      "time": "19:00",
+      "speaker": "Kepes András",
+      "title": "Igazad van!",
+      "venue": "Hódmezővásárhely, Bessenyei Ferenc Művelődési Központ",
+      "price": "Nem ismert",
+      "url": "https://www.tudomanyosstandup.hu/video/kepes-andras-igazad-van-hodmezovasarhely",
       "status": "meghirdetve",
-      "new": true,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
       "date": "2027-03-13",
@@ -623,9 +663,21 @@
       "venue": "Győr, Audi Aréna, Tóth László u. 1.",
       "price": "11 000–16 000 Ft",
       "url": "https://www.tixa.hu/bodocs-tibor-gyorben-innen-mar-csak-gurulunk-stand-up-est-20270313",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-03-19",
+      "time": "19:00",
+      "speaker": "Kepes András",
+      "title": "Igazad van!",
+      "venue": "Mosonmagyaróvár, Flesch Központ",
+      "price": "Nem ismert",
+      "url": "https://tudomanyosstandup.hu/video/kepes-andras-igazad-van-mosonmagyarovar",
       "status": "meghirdetve",
-      "new": true,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
       "date": "2027-03-21",
@@ -636,7 +688,7 @@
       "price": "Teltház",
       "url": "https://m.dumaszinhaz.hu/eloadasok?actor=6",
       "status": "teltház",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -648,7 +700,7 @@
       "price": "Teltház",
       "url": "https://m.dumaszinhaz.hu/eloadasok?actor=6",
       "status": "teltház",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -660,7 +712,7 @@
       "price": "Teltház",
       "url": "https://m.dumaszinhaz.hu/eloadasok?actor=6",
       "status": "teltház",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -672,7 +724,7 @@
       "price": "Teltház",
       "url": "https://m.dumaszinhaz.hu/eloadasok?actor=6",
       "status": "teltház",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
@@ -683,9 +735,21 @@
       "venue": "Budapest, STRT Oktatóterem, Lövőház u. 39. (hibrid)",
       "price": "139 900 Ft + áfa",
       "url": "https://strtakademia.hu/tanfolyamok/ai-vezetoknek-tanfolyam/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-04-08",
+      "time": "19:00",
+      "speaker": "Kepes András",
+      "title": "A boldog hülye és az okos depressziós",
+      "venue": "Debrecen, Lovarda, Kassai út 26.",
+      "price": "Nem ismert",
+      "url": "https://lovarda.hu/hu/programok/tudomanyos-stand-up-kepes-andras-a-boldog-hulye-es-az-okos-depresszios",
       "status": "meghirdetve",
-      "new": true,
-      "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
       "date": "2027-04-22",
@@ -696,8 +760,20 @@
       "price": "8 700 Ft-tól (tájékoztató)",
       "url": "https://visitbekescsaba.com/hu/kepes-andras-eloadasa-1",
       "status": "meghirdetve",
-      "new": true,
+      "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-05-07",
+      "time": "19:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Shakespeare és zene – Zenés beszélgetések",
+      "venue": "Szombathely, Bartók Terem, Rákóczi Ferenc u. 3.",
+      "price": "4 000 Ft",
+      "url": "https://sso.hu/hu/zenes-beszelgetesek-sorozat-2026-2027-amikor-a-zene-torteneteket-nyit-meg/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
       "date": "2027-05-25",
@@ -707,9 +783,33 @@
       "venue": "Budapest, STRT Oktatóterem, Lövőház u. 39. (hibrid)",
       "price": "139 900 Ft + áfa",
       "url": "https://strtakademia.hu/tanfolyamok/ai-vezetoknek-tanfolyam/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-09-09",
+      "time": "",
+      "speaker": "Balogh Péter",
+      "title": "AI Summit Budapest 2027 – konferencia",
+      "venue": "Budapest, Magyar Zene Háza / Néprajzi Múzeum",
+      "price": "Nem ismert",
+      "url": "https://aisummitbudapest.hu/speaker/5769",
       "status": "meghirdetve",
-      "new": true,
-      "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt. A konferencia szeptember 9–10.; a személyes előadás napja, órája és terme még nem ismert."
+    },
+    {
+      "date": "2027-09-09",
+      "time": "",
+      "speaker": "Pogátsa Zoltán",
+      "title": "AI Summit Budapest 2027 – konferencia",
+      "venue": "Budapest, Magyar Zene Háza / Néprajzi Múzeum",
+      "price": "Nem ismert",
+      "url": "https://aisummitbudapest.hu/speaker/5708",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt. A konferencia szeptember 9–10.; a személyes előadás napja, órája és terme még nem ismert."
     }
   ]
 }
