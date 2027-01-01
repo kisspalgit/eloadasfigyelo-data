@@ -2,7 +2,7 @@
   "version": 1,
   "updatedAt": "2027-01-01T08:00:28+01:00",
   "complete": false,
-  "note": "2027.01.01. Mind a 26 névre indult nyilvános keresés; Facebook robots.txt, LinkedIn és szervezői lefedettség részleges. 9 újonnan azonosított tétel, friss meghirdetési dátum egyiknél sem bizonyított; new=false. A korábbi jövőbeli tételek megőrizve, a ma vissza nem igazolt státuszok ellenőrizendők. Az Eskü esetén Puzsér szerzősége nem bizonyít személyes jelenlétet, ezért nincs felvéve. Konferencia kezdőnapja a dátum, amíg személyes időpont nincs. NAS mai szinkronja nem ellenőrzött. A két újonnan felvett előadó (Zacher Gábor, Kende-Hofherr Krisztina) eseményeinek keresése a következő napi futás része.",
+  "note": "2027.01.01. Mind a 26 névre indult nyilvános keresés; Facebook robots.txt, LinkedIn és szervezői lefedettség részleges. 9 újonnan azonosított tétel, friss meghirdetési dátum egyiknél sem bizonyított; new=false. A korábbi jövőbeli tételek megőrizve, a ma vissza nem igazolt státuszok ellenőrizendők. Az Eskü esetén Puzsér szerzősége nem bizonyít személyes jelenlétet, ezért nincs felvéve. Konferencia kezdőnapja a dátum, amíg személyes időpont nincs. NAS mai szinkronja nem ellenőrzött. A három újonnan felvett előadó (Zacher Gábor, Kende-Hofherr Krisztina, Náray Tamás) eseményeinek keresése a következő napi futás része.",
   "speakers": [
     "Al Ghaoui Hesna",
     "Alföldi Róbert",
@@ -22,6 +22,7 @@
     "Kovács András Péter",
     "Krekó Péter",
     "Moldován András",
+    "Náray Tamás",
     "Oszkó Péter",
     "Pogátsa Zoltán",
     "Puzsér Róbert",
