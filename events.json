@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:00:28+01:00",
+  "updatedAt": "2027-01-01T20:04:49.066Z",
   "complete": false,
-  "note": "2027.01.01. Mind a 26 névre indult nyilvános keresés; Facebook robots.txt, LinkedIn és szervezői lefedettség részleges. 9 újonnan azonosított tétel, friss meghirdetési dátum egyiknél sem bizonyított; new=false. A korábbi jövőbeli tételek megőrizve, a ma vissza nem igazolt státuszok ellenőrizendők. Az Eskü esetén Puzsér szerzősége nem bizonyít személyes jelenlétet, ezért nincs felvéve. Konferencia kezdőnapja a dátum, amíg személyes időpont nincs. NAS mai szinkronja nem ellenőrzött. A három újonnan felvett előadó (Zacher Gábor, Kende-Hofherr Krisztina, Náray Tamás) eseményeinek keresése a következő napi futás része. A figyelt lista Dóra Gyula és Nagy Ágnes felvételével 31 főre bővült; első teljes keresésük a következő napi futás része. Gördülő időablak: 2027-01-01–2027-07-01; a későbbi ismert programok külön megőrizve.",
+  "note": "2027.01.01. soron kívüli futás. Mind a 31 előadóra indult nyilvános név szerinti keresés; 32 új adatbázisrekord (8 közös tervezett program két előadóhoz rendelve; az adott alkalmon való szereplés ellenőrizendő). A Titkos Tanácsok Nőknek naptárában szereplő 8 tervet különösen a nyitási időpontok szerint kell visszaellenőrizni; a közvetlen oldal megnyitása nem sikerült, indexelt tartalom alapján. A meghirdetés napja nem bizonyított, ezért új jelzés nincs. A korábbi jövőbeli eseményeket megőriztük; nem mindegyik kapott ismételt státuszellenőrzést. Facebook események robots.txt korlátozás és LinkedIn lefedettség részleges; ezért complete=false. Gördülő időablak: 2027-01-01–2027-07-01; 2 későbbi esemény külön megőrizve. NAS óránkénti szinkron.",
   "speakers": [
     "Al Ghaoui Hesna",
     "Alföldi Róbert",
@@ -64,6 +64,18 @@
     {
       "date": "2027-01-05",
       "time": "18:00",
+      "speaker": "Dóra Gyula",
+      "title": "Koronaigazítás",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Jelentkezés tervezett nyitása január 2. 11:00; 18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-01-05",
+      "time": "18:00",
       "speaker": "Kovács András Péter",
       "title": "Add tovább!",
       "venue": "Pécs, Lauber Dezső Sportcsarnok",
@@ -71,6 +83,18 @@
       "url": "https://dumaszinhaz.hu/fellepok/kovacs-andras-peter/",
       "status": "meghirdetve",
       "new": false
+    },
+    {
+      "date": "2027-01-05",
+      "time": "18:00",
+      "speaker": "Nagy Ágnes",
+      "title": "Koronaigazítás",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Jelentkezés tervezett nyitása január 2. 11:00; 18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
     },
     {
       "date": "2027-01-06",
@@ -469,6 +493,54 @@
       "note": "Időpont és helyszín ellenőrizve, ár korábbi adat. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
+      "date": "2027-01-29",
+      "time": "19:00",
+      "speaker": "Zacher Gábor",
+      "title": "Függőségeink nyomában",
+      "venue": "Budapest, UP Rendezvénytér, Szent István tér 13–14.",
+      "price": "6 989–9 189 Ft (jegyoldal)",
+      "url": "https://uprendezvenyter.hu/esemenyek/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-01-30",
+      "time": "",
+      "speaker": "Dóra Gyula",
+      "title": "Hogyan szelídítsünk férfit? – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Január 30–31.; jelentkezés tervezett nyitása január 18. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-01-30",
+      "time": "",
+      "speaker": "Nagy Ágnes",
+      "title": "Hogyan szelídítsünk férfit? – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Január 30–31.; jelentkezés tervezett nyitása január 18. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-01-30",
+      "time": "20:00",
+      "speaker": "Geszti Péter",
+      "title": "Geszti Poptimista Show – koncert",
+      "venue": "Budapest, MVM Dome",
+      "price": "Nem ismert",
+      "url": "https://mvm-dome.hu/hu/events/geszti-poptimista-show",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Kezdés 20:00 a kultura.hu programoldala alapján; helyszín oldalán még nem közölték."
+    },
+    {
       "date": "2027-02-01",
       "time": "19:00",
       "speaker": "Udvaros Dorottya",
@@ -479,6 +551,30 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-02-02",
+      "time": "18:00",
+      "speaker": "Dóra Gyula",
+      "title": "Koronaigazítás",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-02-02",
+      "time": "18:00",
+      "speaker": "Nagy Ágnes",
+      "title": "Koronaigazítás",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
     },
     {
       "date": "2027-02-02",
@@ -503,6 +599,78 @@
       "status": "teltház",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-02-04",
+      "time": "",
+      "speaker": "Pogátsa Zoltán",
+      "title": "Az ügyfélélmény jövője a vállalatoknál – üzleti reggeli",
+      "venue": "Budapest, Larus Rendezvényközpont",
+      "price": "Díjtalan, regisztrációhoz kötött",
+      "url": "https://daktela.com/hu/ugyfelelmeny-jovoje-2027",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Rendezvény 09:30–13:00; előadás pontos kezdése nem ismert; regisztráció januártól, szakmai célközönség."
+    },
+    {
+      "date": "2027-02-04",
+      "time": "19:00",
+      "speaker": "Zacher Gábor",
+      "title": "Mindennapi függőségeink",
+      "venue": "Keszthely, Balaton Színház, Fő tér 3.",
+      "price": "5 990 Ft (helyszín)",
+      "url": "https://goldmarkmk.hu/esemeny/dr-zacher-gabor-mindennapi-fuggosegeink/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-02-05",
+      "time": "19:00",
+      "speaker": "Al Ghaoui Hesna",
+      "title": "Buborékok – interaktív beszélgetés",
+      "venue": "Budapest, Marczibányi Téri Művelődési Központ",
+      "price": "Nem ismert",
+      "url": "https://loupe.hu/repertoar/buborekok",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-02-06",
+      "time": "",
+      "speaker": "Dóra Gyula",
+      "title": "Nőiesség Intenzív – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Február 6–7.; jelentkezés tervezett nyitása január 25. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-02-06",
+      "time": "",
+      "speaker": "Nagy Ágnes",
+      "title": "Nőiesség Intenzív – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Február 6–7.; jelentkezés tervezett nyitása január 25. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-02-08",
+      "time": "19:00",
+      "speaker": "Bod Péter Ákos",
+      "title": "Általános költségvetési GAZ-SÁGOK",
+      "venue": "Budapest, Aranytíz Kultúrház",
+      "price": "Nem ismert",
+      "url": "https://www.tudomanyosstandup.hu/video/bod_peter_akos_gazsagok_budapest_aranytiz",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
     },
     {
       "date": "2027-02-10",
@@ -530,6 +698,18 @@
     },
     {
       "date": "2027-02-12",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
+      "price": "Dinamikus ár",
+      "url": "https://www.jegy.hu/program/add-tovabb-kovacs-andras-peter-onallo-estje-elozenekar-feher-boldizsar-192334",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-02-12",
       "time": "19:00",
       "speaker": "Rab Árpád",
       "title": "A figyelem válsága",
@@ -539,6 +719,42 @@
       "status": "meghirdetve",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-02-13",
+      "time": "",
+      "speaker": "Dóra Gyula",
+      "title": "Női kommunikáció – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Február 13–14.; jelentkezés tervezett nyitása február 1. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-02-13",
+      "time": "",
+      "speaker": "Nagy Ágnes",
+      "title": "Női kommunikáció – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Február 13–14.; jelentkezés tervezett nyitása február 1. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-02-16",
+      "time": "18:30",
+      "speaker": "Moldován András",
+      "title": "Légy a legjobb önmagad",
+      "venue": "Eger, Bartakovics Béla Közösségi Ház, Knézich Károly utca 8.",
+      "price": "Nem ismert",
+      "url": "https://programradar.hu/e/f6e793944c0d1caf",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Programgyűjtő találat; hivatalos szervezői megerősítés szükséges."
     },
     {
       "date": "2027-02-17",
@@ -563,6 +779,18 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-02-23",
+      "time": "14:30",
+      "speaker": "Barabási Albert-László",
+      "title": "Network Science: From Complex Systems to Network Materials",
+      "venue": "Garching, Németország, Max Planck Institute of Quantum Optics, Herbert Walther Lecture Hall",
+      "price": "Nem ismert",
+      "url": "https://www.mpq.mpg.de/events/47093/5381858",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "A személyes előadás meghirdetve; nyilvános részvétel feltételei nem megerősítettek."
     },
     {
       "date": "2027-02-23",
@@ -614,6 +842,18 @@
     },
     {
       "date": "2027-02-25",
+      "time": "19:00",
+      "speaker": "Zacher Gábor",
+      "title": "Mindennapi függőségeink",
+      "venue": "Tamási, Művelődési Központ, Szabadság utca 50.",
+      "price": "6 570 Ft (jegyoldal)",
+      "url": "https://chatbot.jegy.hu/program/dr-zacher-gabor-mindennapi-fuggosegeink-tamasi-200063",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-02-25",
       "time": "20:30",
       "speaker": "Bödőcs Tibor",
       "title": "Innen már csak gurulunk",
@@ -635,6 +875,30 @@
       "status": "meghirdetve",
       "new": false,
       "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
+    },
+    {
+      "date": "2027-03-05",
+      "time": "19:00",
+      "speaker": "Zacher Gábor",
+      "title": "Mérgek, mítoszok és a valóság",
+      "venue": "Győr, Richter János Hangverseny- és Konferenciaterem",
+      "price": "7 990 Ft",
+      "url": "https://hellogyor.hu/programok/6225-mergek-mitoszok-es-a-valosag",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-03-10",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, RaM-ArT Színház, Kárpát u. 23.",
+      "price": "Nem ismert",
+      "url": "https://ramart.hu/add-tovabb-kovacs-andras-peter-onallo-estje/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
     },
     {
       "date": "2027-03-11",
@@ -662,6 +926,30 @@
     },
     {
       "date": "2027-03-13",
+      "time": "",
+      "speaker": "Dóra Gyula",
+      "title": "Hogyan szelídítsünk férfit? – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Március 13–14.; jelentkezés tervezett nyitása március 1. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-03-13",
+      "time": "",
+      "speaker": "Nagy Ágnes",
+      "title": "Hogyan szelídítsünk férfit? – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Március 13–14.; jelentkezés tervezett nyitása március 1. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-03-13",
       "time": "19:00",
       "speaker": "Bödőcs Tibor",
       "title": "Innen már csak gurulunk",
@@ -671,6 +959,30 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-03-16",
+      "time": "18:00",
+      "speaker": "Dóra Gyula",
+      "title": "Koronaigazítás",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-03-16",
+      "time": "18:00",
+      "speaker": "Nagy Ágnes",
+      "title": "Koronaigazítás",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
     },
     {
       "date": "2027-03-19",
@@ -683,6 +995,30 @@
       "status": "meghirdetve",
       "new": false,
       "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
+    },
+    {
+      "date": "2027-03-20",
+      "time": "",
+      "speaker": "Dóra Gyula",
+      "title": "Női kommunikáció – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Március 20–21.; jelentkezés tervezett nyitása március 8. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-03-20",
+      "time": "",
+      "speaker": "Nagy Ágnes",
+      "title": "Női kommunikáció – kétnapos workshop",
+      "venue": "Budapest, pontos cím később",
+      "price": "Nem ismert",
+      "url": "https://titkostanacsoknoknek.hu/programnaptar/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Március 20–21.; jelentkezés tervezett nyitása március 8. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
     },
     {
       "date": "2027-03-21",
@@ -707,6 +1043,18 @@
       "status": "teltház",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-03-22",
+      "time": "19:00",
+      "speaker": "Kepes András",
+      "title": "Igazad van!",
+      "venue": "Pápa, Jókai Mór Művelődési Központ",
+      "price": "Nem ismert",
+      "url": "https://jmkpapa.hu/rendezv%C3%A9nyek/kepes-andras-igazad-van-eloadasa-papan/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
     },
     {
       "date": "2027-04-04",
@@ -757,6 +1105,18 @@
       "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
     },
     {
+      "date": "2027-04-13",
+      "time": "19:00",
+      "speaker": "Zacher Gábor",
+      "title": "Mérgek, mítoszok és a valóság",
+      "venue": "Veszprém, Hangvilla, Brusznyai Árpád u. 2.",
+      "price": "9 189 Ft (jegyoldal)",
+      "url": "https://www.veszpreminfo.hu/hu/esemenyek/dr-zacher-gabor-mergek-mitoszok-es-a-valosag-eloadas",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
       "date": "2027-04-22",
       "time": "19:00",
       "speaker": "Kepes András",
@@ -767,6 +1127,18 @@
       "status": "meghirdetve",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-04-29",
+      "time": "19:00",
+      "speaker": "Udvaros Dorottya",
+      "title": "Zártkörű Randevú",
+      "venue": "Budapest, RaM-ArT Színház, Kárpát u. 23.",
+      "price": "Nem ismert",
+      "url": "https://ramart.hu/zartkoru-randevu-udvaros-dorottya/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Most azonosított program; közzétételének napja nem igazolt."
     },
     {
       "date": "2027-05-07",
@@ -791,6 +1163,18 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-06-26",
+      "time": "",
+      "speaker": "Geszti Péter",
+      "title": "Geszti Poptimista – koncert",
+      "venue": "Budapest, Budapest Park",
+      "price": "Nem ismert",
+      "url": "https://www.budapestpark.hu/hu/events/geszti-poptimista-2027-06-26",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Kapunyitás 18:00; koncertkezdés nem ismert."
     }
   ],
   "futureEvents": [
