@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T20:04:49.066Z",
+  "updatedAt": "2027-01-01T20:57:36.573Z",
   "complete": false,
-  "note": "2027.01.01. soron kívüli futás. Mind a 31 előadóra indult nyilvános név szerinti keresés; 32 új adatbázisrekord (8 közös tervezett program két előadóhoz rendelve; az adott alkalmon való szereplés ellenőrizendő). A Titkos Tanácsok Nőknek naptárában szereplő 8 tervet különösen a nyitási időpontok szerint kell visszaellenőrizni; a közvetlen oldal megnyitása nem sikerült, indexelt tartalom alapján. A meghirdetés napja nem bizonyított, ezért új jelzés nincs. A korábbi jövőbeli eseményeket megőriztük; nem mindegyik kapott ismételt státuszellenőrzést. Facebook események robots.txt korlátozás és LinkedIn lefedettség részleges; ezért complete=false. Gördülő időablak: 2027-01-01–2027-07-01; 2 későbbi esemény külön megőrizve. NAS óránkénti szinkron.",
+  "note": "2027.01.01. soron kívüli heti mélykutatás, 31/31 előadó, 155 célzott keresőkérdés (egyéni források, név/témaváltozatok, vidéki és jegyoldalak, nyilvános közösségi indexek), további találat-ellenőrzésekkel. 18 újonnan megtalált programrekord, ebből 2 ellenőrizendő (MVÜK archív jelzés és GreenTech tervezett panel), 0 igazoltan frissen meghirdetett. Puzsér lakiteleki és Moldován szegedi helyszínütközése pontosítva; a 2 AI Summit jövőbeli szereplés nem megerősített. Dóra Gyula és Nagy Ágnes nyolc közös tervezett workshopja továbbra is szereplés- és regisztráció-ellenőrzésre vár; január 2. 11:00 az első tervezett jelentkezésnyitás. A közösségi oldalak indexe részleges, egyes közvetlen oldalak ellenőrzőfalba ütköztek, nem minden jegykészlet ellenőrzött. Gördülő időablak: 2027-01-01–2027-07-01; 2 későbbi esemény külön megőrizve. NAS óránkénti szinkron.",
   "speakers": [
     "Al Ghaoui Hesna",
     "Alföldi Róbert",
@@ -48,6 +48,18 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": "Helyszín szerint 20:00; Grecsó saját oldalán 19:00."
+    },
+    {
+      "date": "2027-01-03",
+      "time": "19:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Játék a kastélyban",
+      "venue": "Budapest, Centrál Színház, Révay u. 18.",
+      "price": "Dinamikus ár",
+      "url": "https://centralszinhaz.jegyx1.hu/eloadas/3526",
+      "status": "teltház",
+      "new": false,
+      "note": "A hivatalos műsornaptár és JEGYx1 szereposztása igazolja Alföldi Turai szerepét. A jegyportál szerint elfogyott."
     },
     {
       "date": "2027-01-03",
@@ -124,12 +136,12 @@
       "time": "18:00",
       "speaker": "Puzsér Róbert",
       "title": "Apuzárási Pánik",
-      "venue": "Csömör, Petőfi Sándor Művelődési Ház, Vörösmarty u. 1. / Lakitelek – ellentmondás",
+      "venue": "Lakitelek, Petőfi Sándor Művelődési Ház, Széchenyi krt. 46. (helyszín ellenőrizendő)",
       "price": "6 296 Ft-tól",
       "url": "https://funcode.hu/hu/event/5905-apuzarasi-panik-turne",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "A Funcode címmezője Csömör, a leírás Lakitelek; a szereplés is ellenőrizendő."
+      "note": "A szervezői közleményt tükröző HappeningNext és InfoKártya Lakiteleket, 18:00-t és Puzsér fellépését jelzi. A Funcode Csömör címmezője ellentmond a leírásnak; Lakitelek valószínű, a jegyár és helyszín végleges megerősítése szükséges. https://infokartya.hu/programok/apuzarasi-panik-turne-lakitelek-hu-29991/"
     },
     {
       "date": "2027-01-08",
@@ -212,6 +224,18 @@
       "new": false
     },
     {
+      "date": "2027-01-13",
+      "time": "08:45",
+      "speaker": "Kende-Hofherr Krisztina",
+      "title": "MVÜK évnyitó 2027 – üzleti klubkoncepció",
+      "venue": "Budapest, Haris Park, Marczibányi tér 6–7.",
+      "price": "Tagoknak 12 000 Ft + áfa; vendégár nem ismert",
+      "url": "https://mvuk.hu/esemenyek/5mrd-1mrd-400m-100m-csoportok-rendezvenye-0113/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Szervezői leírásban szerepel és explicit 2027. január 13., de az oldal archívként jelöli, a nyilvános/vendég részvétel és jegyállapot tisztázandó."
+    },
+    {
       "date": "2027-01-14",
       "time": "17:30",
       "speaker": "Puzsér Róbert",
@@ -259,6 +283,18 @@
     },
     {
       "date": "2027-01-15",
+      "time": "18:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Diplomácia",
+      "venue": "Budapest, Rózsavölgyi Szalon, Szervita tér 5.",
+      "price": "15 335–21 000 Ft",
+      "url": "https://koncerthu.jegy.hu/program/diplomacia-alfoldi-robert-sztarenki-pal-bardi-gergo-suto-andras-varga-adam-164174",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A Rózsavölgyi Szalon januári/februári műsora és jegyoldala megerősíti a szereplést; konkrét szabad hely nem ellenőrzött."
+    },
+    {
+      "date": "2027-01-15",
       "time": "18:30",
       "speaker": "Moldován András",
       "title": "Légy a legjobb önmagad",
@@ -290,6 +326,18 @@
       "url": "https://dumaszinhaz.hu/fellepok/kovacs-andras-peter/",
       "status": "meghirdetve",
       "new": false
+    },
+    {
+      "date": "2027-01-17",
+      "time": "19:00",
+      "speaker": "Udvaros Dorottya",
+      "title": "Emberek, helyek és dolgok",
+      "venue": "Budapest, RaM-ArT Színház, Kárpát u. 23.",
+      "price": "Nem ismert",
+      "url": "https://ramart.hu/emberek-helyek-es-dolgok/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "RaM-ArT hivatalos szereposztás és Loupe hivatalos műsora egyezik; jegyvásárlás szerepel, tényleges szabad hely nem ellenőrzött."
     },
     {
       "date": "2027-01-19",
@@ -327,6 +375,18 @@
       "note": "Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
+      "date": "2027-01-20",
+      "time": "19:00",
+      "speaker": "Udvaros Dorottya",
+      "title": "Emberek, helyek és dolgok",
+      "venue": "Budapest, RaM-ArT Színház, Kárpát u. 23.",
+      "price": "Nem ismert",
+      "url": "https://ramart.hu/emberek-helyek-es-dolgok/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "RaM-ArT hivatalos szereposztás és Loupe hivatalos műsora egyezik; jegyvásárlás szerepel, tényleges szabad hely nem ellenőrzött."
+    },
+    {
       "date": "2027-01-21",
       "time": "18:00",
       "speaker": "Kovács András Péter",
@@ -337,6 +397,18 @@
       "status": "teltház",
       "new": false,
       "note": "Teltház"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "19:30",
+      "speaker": "Alföldi Róbert",
+      "title": "Az utolsó óra – Jordán Tamással",
+      "venue": "Budapest, Rózsavölgyi Szalon, Szervita tér 5.",
+      "price": "Nem ismert",
+      "url": "https://koncerthu.jegy.hu/program/az-utolso-ora-jordan-tamas-alfoldi-robert-164170",
+      "status": "teltház",
+      "new": false,
+      "note": "A szalon műsora és jegyoldal megerősíti a szereplést. A legfrissebb jegyoldal szerint elfogyott, régebbi index jegyvásárlást mutatott."
     },
     {
       "date": "2027-01-21",
@@ -409,6 +481,18 @@
       "new": false
     },
     {
+      "date": "2027-01-25",
+      "time": "19:30",
+      "speaker": "Alföldi Róbert",
+      "title": "Diplomácia",
+      "venue": "Budapest, Rózsavölgyi Szalon, Szervita tér 5.",
+      "price": "15 335–21 000 Ft",
+      "url": "https://koncerthu.jegy.hu/program/diplomacia-alfoldi-robert-sztarenki-pal-bardi-gergo-suto-andras-varga-adam-164174",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A Rózsavölgyi Szalon januári/februári műsora és jegyoldala megerősíti a szereplést; konkrét szabad hely nem ellenőrzött."
+    },
+    {
       "date": "2027-01-26",
       "time": "",
       "speaker": "Balogh Péter",
@@ -455,6 +539,18 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": "Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "19:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Játék a kastélyban",
+      "venue": "Budapest, Centrál Színház, Révay u. 18.",
+      "price": "Dinamikus ár",
+      "url": "https://centralszinhaz.jegyx1.hu/eloadas/3526",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A hivatalos műsornaptár és JEGYx1 szereposztása igazolja Alföldi Turai szerepét. Jegyvásárlási lehetőség szerepel; konkrét szabad hely nem ellenőrzött."
     },
     {
       "date": "2027-01-28",
@@ -601,6 +697,18 @@
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
+      "date": "2027-02-03",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Élő Adás – közösségi adománygyűjtő est",
+      "venue": "Budapest, Premier Dumaklub, Üllői út 2–4.",
+      "price": "5 550 Ft",
+      "url": "https://dumaszinhaz.hu/eloadasok/elo-adas-kozossegi-adomanygyujto-est-litkai-gergely-kovacs-andras-peter-fulop-viktor-zabolai-margo-2027-02-03-1900",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Dumaszínház és Jegy.hu egybehangzó; jegyvásárlási link, szabad hely nem ellenőrzött."
+    },
+    {
       "date": "2027-02-04",
       "time": "",
       "speaker": "Pogátsa Zoltán",
@@ -661,6 +769,18 @@
       "note": "Február 6–7.; jelentkezés tervezett nyitása január 25. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
     },
     {
+      "date": "2027-02-06",
+      "time": "19:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Játék a kastélyban",
+      "venue": "Budapest, Centrál Színház, Révay u. 18.",
+      "price": "Dinamikus ár",
+      "url": "https://centralszinhaz.jegyx1.hu/eloadas/3526",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A hivatalos műsornaptár és JEGYx1 szereposztása igazolja Alföldi Turai szerepét. Jegyvásárlási lehetőség szerepel; konkrét szabad hely nem ellenőrzött."
+    },
+    {
       "date": "2027-02-08",
       "time": "19:00",
       "speaker": "Bod Péter Ákos",
@@ -671,6 +791,18 @@
       "status": "meghirdetve",
       "new": false,
       "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-02-09",
+      "time": "19:30",
+      "speaker": "Alföldi Róbert",
+      "title": "Az utolsó óra – Jordán Tamással",
+      "venue": "Budapest, Rózsavölgyi Szalon, Szervita tér 5.",
+      "price": "Nem ismert",
+      "url": "https://koncerthu.jegy.hu/program/az-utolso-ora-jordan-tamas-alfoldi-robert-164170",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A szalon műsora és jegyoldal megerősíti a szereplést. A tényleges jegykészlet és ár nem ellenőrzött."
     },
     {
       "date": "2027-02-10",
@@ -689,12 +821,24 @@
       "time": "18:30",
       "speaker": "Moldován András",
       "title": "Légy a legjobb önmagad",
-      "venue": "Szeged, IH Rendezvényközpont, Felső Tisza-part 2.",
+      "venue": "Szeged, Szent-Györgyi Albert Agóra, Kálvária sgt. 23. / IH – forrásütközés",
       "price": "Nem ismert",
-      "url": "https://szegedtourism.hu/hu/esemeny/legy-a-legjobb-onmagad-moldovan-andras-eloadasa/",
+      "url": "https://jegy.link/legy-a-legjobb-onmagad-szeged-270211",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "Az Agóra is listázza; a Tourinform IH helyszínt ír. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: ellenőrizendő"
+      "note": "A jegyoldal és az iszeged.hu az Agórát, a Szeged Tourinform az IH-t adja meg; a jegyoldal alapján Agóra valószínű, megerősítés szükséges."
+    },
+    {
+      "date": "2027-02-12",
+      "time": "18:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Az utolsó óra – Jordán Tamással",
+      "venue": "Budapest, Rózsavölgyi Szalon, Szervita tér 5.",
+      "price": "Nem ismert",
+      "url": "https://koncerthu.jegy.hu/program/az-utolso-ora-jordan-tamas-alfoldi-robert-164170",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A szalon műsora és jegyoldal megerősíti a szereplést. A tényleges jegykészlet és ár nem ellenőrzött."
     },
     {
       "date": "2027-02-12",
@@ -745,6 +889,18 @@
       "note": "Február 13–14.; jelentkezés tervezett nyitása február 1. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
     },
     {
+      "date": "2027-02-13",
+      "time": "18:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Diplomácia",
+      "venue": "Budapest, Rózsavölgyi Szalon, Szervita tér 5.",
+      "price": "15 335–21 000 Ft",
+      "url": "https://koncerthu.jegy.hu/program/diplomacia-alfoldi-robert-sztarenki-pal-bardi-gergo-suto-andras-varga-adam-164174",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A Rózsavölgyi Szalon januári/februári műsora és jegyoldala megerősíti a szereplést; konkrét szabad hely nem ellenőrzött."
+    },
+    {
       "date": "2027-02-16",
       "time": "18:30",
       "speaker": "Moldován András",
@@ -767,6 +923,18 @@
       "status": "meghirdetve",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-02-18",
+      "time": "18:00",
+      "speaker": "Bödőcs Tibor",
+      "title": "Innen már csak gurulunk",
+      "venue": "Mezőkövesd, Közösségi Ház, Szent László tér 24.",
+      "price": "10 000 Ft",
+      "url": "https://www.tixa.hu/bodocs-tibor-stand-up-est-mezokovesd-2027",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Tixa és Programradar egyező program. A szabad ülőhelyek nem igazoltak."
     },
     {
       "date": "2027-02-18",
@@ -863,6 +1031,30 @@
       "status": "teltház",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-02-26",
+      "time": "19:00",
+      "speaker": "Udvaros Dorottya",
+      "title": "Emberek, helyek és dolgok",
+      "venue": "Budapest, RaM-ArT Színház, Kárpát u. 23.",
+      "price": "Nem ismert",
+      "url": "https://ramart.hu/emberek-helyek-es-dolgok/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "RaM-ArT hivatalos szereposztás és Loupe hivatalos műsora egyezik; jegyvásárlás szerepel, tényleges szabad hely nem ellenőrzött."
+    },
+    {
+      "date": "2027-02-28",
+      "time": "15:00",
+      "speaker": "Alföldi Róbert",
+      "title": "Játék a kastélyban",
+      "venue": "Budapest, Centrál Színház, Révay u. 18.",
+      "price": "Dinamikus ár",
+      "url": "https://centralszinhaz.jegyx1.hu/eloadas/3526",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A hivatalos műsornaptár és JEGYx1 szereposztása igazolja Alföldi Turai szerepét. Jegyvásárlási lehetőség szerepel; konkrét szabad hely nem ellenőrzött."
     },
     {
       "date": "2027-03-04",
@@ -1165,6 +1357,30 @@
       "note": "A további turnusok kezdési órája külön nincs feltüntetve; az oktatók között Balogh Petya szerepel. A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
+      "date": "2027-05-27",
+      "time": "",
+      "speaker": "Rab Árpád",
+      "title": "GreenTech – Az elhangolódás kora (tervezett panel)",
+      "venue": "Zalaegerszeg, ZalaZONE",
+      "price": "Nem ismert",
+      "url": "https://greentechzalaegerszeg.hu/program/az-elhangolodas-kora-mesterseges-intelligencia-egeszseg-es-az-ember-jovoje-a-technologiai-korszakvaltas-idejen/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "A konferencia május 27–28.; Rab Árpád tervezett résztvevő, a nap és időpont, regisztráció és személyes részvétel nem igazolt; a közvetlen oldal megnyitása ellenőrzőfalba ütközött."
+    },
+    {
+      "date": "2027-06-08",
+      "time": "20:00",
+      "speaker": "Csányi Vilmos",
+      "title": "Mesterséges vagy természetes? – vita Mérő Lászlóval",
+      "venue": "Budapest, Városmajori Szabadtéri Színpad, Szamos u. 2/B",
+      "price": "Nem ismert",
+      "url": "https://varosmajoriszinpad.hu/eloadasok/csanyi-vilmos-mero-laszlo-mesterseges-vagy-termeszetes/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A helyszín és Budapest Calendar megerősíti; a hivatalos oldalon jegylink van, a tényleges ár és készlet nem ellenőrzött."
+    },
+    {
       "date": "2027-06-26",
       "time": "",
       "speaker": "Geszti Péter",
@@ -1186,9 +1402,9 @@
       "venue": "Budapest, Magyar Zene Háza / Néprajzi Múzeum",
       "price": "Nem ismert",
       "url": "https://aisummitbudapest.hu/speaker/5769",
-      "status": "meghirdetve",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt. A konferencia szeptember 9–10.; a személyes előadás napja, órája és terme még nem ismert."
+      "note": "A jelenlegi 2027-es konferenciakeret szeptember 9–10., de a közvetlen előadói adatlap 2026-os programot mutat; a 2027-es szereplés nem bizonyított. Megőrizve ellenőrizendőként."
     },
     {
       "date": "2027-09-09",
@@ -1198,9 +1414,9 @@
       "venue": "Budapest, Magyar Zene Háza / Néprajzi Múzeum",
       "price": "Nem ismert",
       "url": "https://aisummitbudapest.hu/speaker/5708",
-      "status": "meghirdetve",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt. A konferencia szeptember 9–10.; a személyes előadás napja, órája és terme még nem ismert."
+      "note": "A jelenlegi 2027-es konferenciakeret szeptember 9–10., de a közvetlen előadói adatlap 2026-os programot mutat; a 2027-es szereplés nem bizonyított. Megőrizve ellenőrizendőként."
     }
   ]
 }
