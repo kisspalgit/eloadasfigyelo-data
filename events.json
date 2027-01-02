@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T20:57:36.573Z",
+  "updatedAt": "2027-01-02T07:58:49+01:00",
   "complete": false,
-  "note": "2027.01.01. soron kívüli heti mélykutatás, 31/31 előadó, 155 célzott keresőkérdés (egyéni források, név/témaváltozatok, vidéki és jegyoldalak, nyilvános közösségi indexek), további találat-ellenőrzésekkel. 18 újonnan megtalált programrekord, ebből 2 ellenőrizendő (MVÜK archív jelzés és GreenTech tervezett panel), 0 igazoltan frissen meghirdetett. Puzsér lakiteleki és Moldován szegedi helyszínütközése pontosítva; a 2 AI Summit jövőbeli szereplés nem megerősített. Dóra Gyula és Nagy Ágnes nyolc közös tervezett workshopja továbbra is szereplés- és regisztráció-ellenőrzésre vár; január 2. 11:00 az első tervezett jelentkezésnyitás. A közösségi oldalak indexe részleges, egyes közvetlen oldalak ellenőrzőfalba ütköztek, nem minden jegykészlet ellenőrzött. Gördülő időablak: 2027-01-01–2027-07-01; 2 későbbi esemény külön megőrizve. NAS óránkénti szinkron.",
+  "note": "2027.01.02. Napi keresés mind a 31 névre, egyéni és nyilvános szervezői/jegyforrások, részleges közösségi indexek. 29 újonnan azonosított aktív rekord, 6 későbbi jelzés, 0 igazoltan frissen meghirdetett. A programgyűjtő-only találatok ellenőrizendők. Facebook/LinkedIn és egyes közvetlen oldalak korlátozottak; nem minden jegykészlet és korábbi esemény státusza ellenőrizhető. Január 5-i Koronaigazítás tervezett regisztrációja január 2. 11:00. Gördülő időablak: 2027-01-02–2027-07-02.",
   "speakers": [
     "Al Ghaoui Hesna",
     "Alföldi Róbert",
@@ -38,18 +38,6 @@
   ],
   "events": [
     {
-      "date": "2027-01-01",
-      "time": "20:00",
-      "speaker": "Grecsó Krisztián",
-      "title": "Csík Zenekar újévi koncertje – irodalmi vendégszereplés",
-      "venue": "Budapest Kongresszusi Központ, Jagelló út 1–3.",
-      "price": "9 900–25 000 Ft",
-      "url": "https://www.bcc.hu/hu/events/csik-zenekar-ujevi-koncertje-vendegek-beck-zoli-grecso-krisztian-kiss-tibor-mezo-misi/",
-      "status": "ellenőrizendő",
-      "new": false,
-      "note": "Helyszín szerint 20:00; Grecsó saját oldalán 19:00."
-    },
-    {
       "date": "2027-01-03",
       "time": "19:00",
       "speaker": "Alföldi Róbert",
@@ -57,9 +45,9 @@
       "venue": "Budapest, Centrál Színház, Révay u. 18.",
       "price": "Dinamikus ár",
       "url": "https://centralszinhaz.jegyx1.hu/eloadas/3526",
-      "status": "teltház",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "A hivatalos műsornaptár és JEGYx1 szereposztása igazolja Alföldi Turai szerepét. A jegyportál szerint elfogyott."
+      "note": "Korábban teltház; a jelenlegi jegyoldal vásárlási linket mutat, tényleges ülőhely nem igazolt."
     },
     {
       "date": "2027-01-03",
@@ -83,7 +71,7 @@
       "url": "https://titkostanacsoknoknek.hu/programnaptar/",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "Jelentkezés tervezett nyitása január 2. 11:00; 18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+      "note": "Tervezett jelentkezésnyitás január 2. 11:00, a reggeli ellenőrzéskor még nem igazolható; közvetlen oldal nem elérhető. Személyes részvétel és ár ellenőrizendő."
     },
     {
       "date": "2027-01-05",
@@ -106,7 +94,7 @@
       "url": "https://titkostanacsoknoknek.hu/programnaptar/",
       "status": "ellenőrizendő",
       "new": false,
-      "note": "Jelentkezés tervezett nyitása január 2. 11:00; 18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+      "note": "Tervezett jelentkezésnyitás január 2. 11:00, a reggeli ellenőrzéskor még nem igazolható; közvetlen oldal nem elérhető. Személyes részvétel és ár ellenőrizendő."
     },
     {
       "date": "2027-01-06",
@@ -234,6 +222,18 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": "Szervezői leírásban szerepel és explicit 2027. január 13., de az oldal archívként jelöli, a nyilvános/vendég részvétel és jegyállapot tisztázandó."
+    },
+    {
+      "date": "2027-01-13",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Síkideg X KAP és Lakatos Laci",
+      "venue": "Budapest, MOMkult, Csörsz u. 18.",
+      "price": "Nem ismert",
+      "url": "https://otpmobil.jegy.hu/program/sikideg-x-kap-es-lakatos-laci-199795",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-01-14",
@@ -368,11 +368,11 @@
       "speaker": "Alföldi Róbert",
       "title": "GasztroTalkShow – Stohl Andrással",
       "venue": "Szeged, IH Rendezvényközpont",
-      "price": "8 000–10 900 Ft (korábbi adat)",
+      "price": "8 000–10 900 Ft (elővétel)",
       "url": "https://www.ihrendezvenykozpont.hu/programok/gasztrotalkshow-alfoldi-roberttel-es-stohl-andrassal-ih-szeged.html",
-      "status": "ellenőrizendő",
+      "status": "meghirdetve",
       "new": false,
-      "note": "Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+      "note": "A helyszín hivatalos programja megerősíti."
     },
     {
       "date": "2027-01-20",
@@ -589,6 +589,18 @@
       "note": "Időpont és helyszín ellenőrizve, ár korábbi adat. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
+      "date": "2027-01-28",
+      "time": "21:30",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
+      "price": "Dinamikus ár",
+      "url": "https://dumaszinhaz.hu/eloadasok?actor=3",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
       "date": "2027-01-29",
       "time": "19:00",
       "speaker": "Zacher Gábor",
@@ -722,6 +734,18 @@
     },
     {
       "date": "2027-02-04",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Kisvárda, pontos helyszín ellenőrizendő",
+      "price": "8 890 Ft-tól (tájékoztató)",
+      "url": "https://www.spotlive.hu/esemeny/17868-add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-feher-boldizsar",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Programgyűjtő; eltérő helyszínadatok, közvetlen szervezői ellenőrzés szükséges."
+    },
+    {
+      "date": "2027-02-04",
       "time": "19:00",
       "speaker": "Zacher Gábor",
       "title": "Mindennapi függőségeink",
@@ -731,6 +755,18 @@
       "status": "meghirdetve",
       "new": false,
       "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-02-05",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Hajdúnánás, Kéky Lajos Városi Művelődési Központ, Köztársaság tér 6.",
+      "price": "Dinamikus ár",
+      "url": "https://jegyekitt.jegy.hu/program/add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-feher-boldizsar-200656",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-02-05",
@@ -781,6 +817,30 @@
       "note": "A hivatalos műsornaptár és JEGYx1 szereposztása igazolja Alföldi Turai szerepét. Jegyvásárlási lehetőség szerepel; konkrét szabad hely nem ellenőrzött."
     },
     {
+      "date": "2027-02-07",
+      "time": "16:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Átrium, Margit körút 55.",
+      "price": "Dinamikus ár",
+      "url": "https://dumaszinhaz.jegy.hu/program/add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-feher-boldizsar-198351?event_disabler=135",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-02-07",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Átrium, Margit körút 55.",
+      "price": "Dinamikus ár",
+      "url": "https://dumaszinhaz.jegy.hu/program/add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-feher-boldizsar-198351?event_disabler=135",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
       "date": "2027-02-08",
       "time": "19:00",
       "speaker": "Bod Péter Ákos",
@@ -791,6 +851,18 @@
       "status": "meghirdetve",
       "new": false,
       "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-02-09",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Kiskőrös, Petőfi Sándor Művelődési Központ, Petőfi tér 4/A",
+      "price": "Dinamikus ár",
+      "url": "https://dumaszinhaz.jegy.hu/program/add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-fulop-viktor-200685",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-02-09",
@@ -818,15 +890,27 @@
     },
     {
       "date": "2027-02-11",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Gödöllő, Művészetek Háza, Szabadság út 6.",
+      "price": "9 190–11 090 Ft",
+      "url": "https://muza.hu/programok-add-tovabb-kovacs-andras-peter-onallo-estje-2027-02-11-18-00-ora",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-02-11",
       "time": "18:30",
       "speaker": "Moldován András",
       "title": "Légy a legjobb önmagad",
-      "venue": "Szeged, Szent-Györgyi Albert Agóra, Kálvária sgt. 23. / IH – forrásütközés",
+      "venue": "Szeged, Szent-Györgyi Albert Agóra, Kálvária sgt. 23.",
       "price": "Nem ismert",
       "url": "https://jegy.link/legy-a-legjobb-onmagad-szeged-270211",
-      "status": "ellenőrizendő",
+      "status": "meghirdetve",
       "new": false,
-      "note": "A jegyoldal és az iszeged.hu az Agórát, a Szeged Tourinform az IH-t adja meg; a jegyoldal alapján Agóra valószínű, megerősítés szükséges."
+      "note": "Agóra és jegyoldal megerősíti; a korábbi Tourinform IH-t jelölt."
     },
     {
       "date": "2027-02-12",
@@ -865,6 +949,18 @@
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
     },
     {
+      "date": "2027-02-12",
+      "time": "21:30",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
+      "price": "Dinamikus ár",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
       "date": "2027-02-13",
       "time": "",
       "speaker": "Dóra Gyula",
@@ -899,6 +995,18 @@
       "status": "meghirdetve",
       "new": false,
       "note": "A Rózsavölgyi Szalon januári/februári műsora és jegyoldala megerősíti a szereplést; konkrét szabad hely nem ellenőrzött."
+    },
+    {
+      "date": "2027-02-15",
+      "time": "09:00",
+      "speaker": "Balogh Péter",
+      "title": "Angyalbefektető tanfolyam",
+      "venue": "Alsópetény, Prónay-kastély",
+      "price": "419 900 Ft + áfa",
+      "url": "https://strtakademia.hu/tanfolyamok/angyalbefekteto-tanfolyam/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Február 15–16., 9–18 óra; Balogh Petya oktatóként szerepel, saját blokkjának kezdése nem ismert."
     },
     {
       "date": "2027-02-16",
@@ -974,15 +1082,39 @@
     },
     {
       "date": "2027-02-24",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Baja, Városi Színházterem, Oroszlán u. 3.",
+      "price": "Dinamikus ár",
+      "url": "https://www.bacskaimuvelodesikozpont.hu/add-tovabb/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-02-24",
       "time": "18:30",
       "speaker": "Moldován András",
       "title": "Légy a legjobb önmagad",
       "venue": "Budapest, Corvin Mozi",
       "price": "Nem ismert",
       "url": "https://artmozi.hu/filmek/legy-legjobb-onmagad-moldovan-andras-eloadasa-budapesten",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "A Corvin Mozi hivatalos programja megerősíti."
+    },
+    {
+      "date": "2027-02-24",
+      "time": "20:30",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Baja, Városi Színházterem, Oroszlán u. 3.",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-bajai-varosi-szinhazterem.html",
       "status": "ellenőrizendő",
       "new": false,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+      "note": "A második időpontot programgyűjtő jelzi; helyszín hivatalos oldala az elsőt igazolja."
     },
     {
       "date": "2027-02-25",
@@ -995,6 +1127,18 @@
       "status": "teltház",
       "new": false,
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető."
+    },
+    {
+      "date": "2027-02-25",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Komló, Színház- és Hangversenyterem, 48-as tér 5.",
+      "price": "Dinamikus ár",
+      "url": "https://jegyekitt.jegy.hu/program/add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-fulop-viktor-200722",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-02-25",
@@ -1034,6 +1178,18 @@
     },
     {
       "date": "2027-02-26",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Nagyatád, pontos helyszín ellenőrizendő",
+      "price": "Dinamikus ár",
+      "url": "https://www.jegy.hu/city/nagyatad",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-02-26",
       "time": "19:00",
       "speaker": "Udvaros Dorottya",
       "title": "Emberek, helyek és dolgok",
@@ -1043,6 +1199,30 @@
       "status": "meghirdetve",
       "new": false,
       "note": "RaM-ArT hivatalos szereposztás és Loupe hivatalos műsora egyezik; jegyvásárlás szerepel, tényleges szabad hely nem ellenőrzött."
+    },
+    {
+      "date": "2027-02-27",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Szolnok, Tiszaligeti Sportcsarnok",
+      "price": "Dinamikus ár",
+      "url": "https://publicum.hu/programok/kovacs-andras-peter-add-tovabb-onallo-est-szolnokon/",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-02-28",
+      "time": "",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Klauzál Ház, Nagytétényi út 31–33.",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-kovacs-andras-peter.html",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-02-28",
@@ -1058,15 +1238,39 @@
     },
     {
       "date": "2027-03-04",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Szatmárnémeti, Románia, Szakszervezetek Művelődési Háza, Bulevardul Transilvania 3.",
+      "price": "120 RON",
+      "url": "https://dumaszinhaz.hu/eloadasok/add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-feher-boldizsar",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Kezdés helyi román idő szerint; közzététel napja és jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-03-04",
       "time": "19:00",
       "speaker": "Kepes András",
       "title": "Igazad van!",
       "venue": "Ajka, Nagy László Művelődési Központ",
       "price": "Nem ismert",
       "url": "https://tudomanyosstandup.hu/video/kepes-andras-igazad-van-ajka",
-      "status": "meghirdetve",
+      "status": "ellenőrizendő",
       "new": false,
-      "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
+      "note": "A szervezői listában ugyanazon a napon A boldog hülye és az okos depressziós cím is szerepel; végleges cím tisztázandó."
+    },
+    {
+      "date": "2027-03-05",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Hajdúböszörmény, Sillye Gábor Művelődési Központ, Bocskai tér 4.",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-kovacs-andras-peter.html",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-03-05",
@@ -1079,6 +1283,30 @@
       "status": "meghirdetve",
       "new": false,
       "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-03-06",
+      "time": "",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Vác, Városi Sportcsarnok",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-kovacs-andras-peter.html",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-03-08",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Gyöngyös, Dr. Fejes András Sportcsarnok, Kiss Péter u. 2.",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-kovacs-andras-peter.html",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-03-10",
@@ -1094,15 +1322,51 @@
     },
     {
       "date": "2027-03-11",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
+      "price": "Dinamikus ár",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-03-11",
       "time": "19:00",
       "speaker": "Kepes András",
       "title": "Igazad van!",
       "venue": "Baja, Városi Színházterem",
       "price": "Nem ismert",
       "url": "https://www.bacskaimuvelodesikozpont.hu/kepes-andras-igazad-van/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Tudományos Stand Up szervezői program megerősíti."
+    },
+    {
+      "date": "2027-03-11",
+      "time": "21:30",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Corvin Dumaszínház, Corvin sétány 1/b",
+      "price": "Dinamikus ár",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
       "status": "ellenőrizendő",
       "new": false,
-      "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
+      "date": "2027-03-12",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Kisbér, Wass Albert Művelődési Központ és Városi Könyvtár, Városház tér 1.",
+      "price": "8 630–10 690 Ft",
+      "url": "https://szolnok.jegy.hu/program/add-tovabb-kovacs-andras-peter-onallo-estje-musorvezeto-fulop-viktor-201443",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-03-12",
@@ -1153,6 +1417,18 @@
       "note": " A december 29-i GitHub-kivonathoz képest új adat; a tegnapi jelentésben való szereplése nem teljesen ellenőrizhető. Korábbi adat; mai független visszaellenőrzés hiányzik. Korábbi státusz: meghirdetve"
     },
     {
+      "date": "2027-03-13",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Érd, Érd Aréna, Velencei út 39–41.",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-kovacs-andras-peter.html",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
+    },
+    {
       "date": "2027-03-16",
       "time": "18:00",
       "speaker": "Dóra Gyula",
@@ -1163,6 +1439,18 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": "18–21 óra. A közös szervezői naptárban szerepel; az adott alkalom személyes előadói részvétele és ára még külön megerősítendő. Év eleji programterv, nem igazolt friss meghirdetés."
+    },
+    {
+      "date": "2027-03-16",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Dorog, József Attila Művelődési Ház, Otthon tér 1.",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-kovacs-andras-peter.html",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-03-16",
@@ -1302,11 +1590,11 @@
       "speaker": "Zacher Gábor",
       "title": "Mérgek, mítoszok és a valóság",
       "venue": "Veszprém, Hangvilla, Brusznyai Árpád u. 2.",
-      "price": "9 189 Ft (jegyoldal)",
+      "price": "7 990 Ft (szervező); 9 189 Ft (jegyoldal)",
       "url": "https://www.veszpreminfo.hu/hu/esemenyek/dr-zacher-gabor-mergek-mitoszok-es-a-valosag-eloadas",
       "status": "meghirdetve",
       "new": false,
-      "note": "Most azonosított program; közzétételének napja nem igazolt."
+      "note": "Eltérő árak, a jegyoldali díjjal együtt magasabb lehet."
     },
     {
       "date": "2027-04-22",
@@ -1326,11 +1614,23 @@
       "speaker": "Udvaros Dorottya",
       "title": "Zártkörű Randevú",
       "venue": "Budapest, RaM-ArT Színház, Kárpát u. 23.",
-      "price": "Nem ismert",
+      "price": "12 500–20 500 Ft + 990 Ft díj",
       "url": "https://ramart.hu/zartkoru-randevu-udvaros-dorottya/",
       "status": "meghirdetve",
       "new": false,
       "note": "Most azonosított program; közzétételének napja nem igazolt."
+    },
+    {
+      "date": "2027-05-05",
+      "time": "09:00",
+      "speaker": "Balogh Péter",
+      "title": "Nemzetközi piacra lépés – tanfolyam",
+      "venue": "Budapest, STRT Oktatóterem, Lövőház u. 39.",
+      "price": "129 900 Ft + áfa",
+      "url": "https://strtakademia.hu/tanfolyamok/nemzetkozi-piacra-lepes/",
+      "status": "meghirdetve",
+      "new": false,
+      "note": "9–17 óra; az oktató saját blokkjának pontos kezdése nem ismert."
     },
     {
       "date": "2027-05-07",
@@ -1343,6 +1643,18 @@
       "status": "meghirdetve",
       "new": false,
       "note": "Ma újonnan azonosított, a meghirdetés dátuma nem igazolt."
+    },
+    {
+      "date": "2027-05-21",
+      "time": "18:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Budapest, Kőrösi Kőbányai Kulturális Központ, Szent László tér 7–14.",
+      "price": "Dinamikus ár",
+      "url": "https://www.programturizmus.hu/ajanlat-dumaszinhaz-kovacs-andras-peter.html",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Újonnan azonosított; a meghirdetés napja és a tényleges jegykészlet nem igazolt."
     },
     {
       "date": "2027-05-25",
@@ -1367,6 +1679,30 @@
       "status": "ellenőrizendő",
       "new": false,
       "note": "A konferencia május 27–28.; Rab Árpád tervezett résztvevő, a nap és időpont, regisztráció és személyes részvétel nem igazolt; a közvetlen oldal megnyitása ellenőrzőfalba ütközött."
+    },
+    {
+      "date": "2027-05-30",
+      "time": "17:00",
+      "speaker": "Bödőcs Tibor",
+      "title": "Innen már csak gurulunk",
+      "venue": "Budapest, Átrium, Margit körút 55.",
+      "price": "Teltház",
+      "url": "https://dumaszinhaz.hu/eloadasok/innen-mar-csak-gurulunk-bodocs-tibor-onallo-estje-elozenekar-toth-edu-2027-05-30-1700",
+      "status": "teltház",
+      "new": false,
+      "note": "Hivatalos Dumaszínház-lista; újonnan azonosított, közzététel napja nem igazolt."
+    },
+    {
+      "date": "2027-05-30",
+      "time": "20:00",
+      "speaker": "Bödőcs Tibor",
+      "title": "Innen már csak gurulunk",
+      "venue": "Budapest, Átrium, Margit körút 55.",
+      "price": "Teltház",
+      "url": "https://dumaszinhaz.hu/eloadasok/innen-mar-csak-gurulunk-bodocs-tibor-onallo-estje-elozenekar-toth-edu-2027-05-30-2000",
+      "status": "teltház",
+      "new": false,
+      "note": "Hivatalos Dumaszínház-lista; újonnan azonosított, közzététel napja nem igazolt."
     },
     {
       "date": "2027-06-08",
@@ -1394,6 +1730,78 @@
     }
   ],
   "futureEvents": [
+    {
+      "date": "2027-07-23",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Duma Jam",
+      "venue": "Balatonfüred, Balaton Szabadidő- és Konferencia Központ",
+      "price": "Nem ismert",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Hat hónapon túli programgyűjtő-találat; személyes szereplés és jegyadat ellenőrizendő."
+    },
+    {
+      "date": "2027-07-24",
+      "time": "20:00",
+      "speaker": "Kovács András Péter",
+      "title": "All Stars",
+      "venue": "Balatonfüred, Balaton Szabadidő- és Konferencia Központ",
+      "price": "Nem ismert",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Hat hónapon túli programgyűjtő-találat; személyes szereplés és jegyadat ellenőrizendő."
+    },
+    {
+      "date": "2027-07-25",
+      "time": "21:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Balatonfüred, Balaton Szabadidő- és Konferencia Központ",
+      "price": "Nem ismert",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Hat hónapon túli programgyűjtő-találat; személyes szereplés és jegyadat ellenőrizendő."
+    },
+    {
+      "date": "2027-07-30",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Duma Jam",
+      "venue": "Balatonfüred, Balaton Szabadidő- és Konferencia Központ",
+      "price": "Nem ismert",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Hat hónapon túli programgyűjtő-találat; személyes szereplés és jegyadat ellenőrizendő."
+    },
+    {
+      "date": "2027-07-31",
+      "time": "20:00",
+      "speaker": "Kovács András Péter",
+      "title": "All Stars",
+      "venue": "Balatonfüred, Balaton Szabadidő- és Konferencia Központ",
+      "price": "Nem ismert",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Hat hónapon túli programgyűjtő-találat; személyes szereplés és jegyadat ellenőrizendő."
+    },
+    {
+      "date": "2027-08-01",
+      "time": "19:00",
+      "speaker": "Kovács András Péter",
+      "title": "Add tovább!",
+      "venue": "Balatonfüred, Balaton Szabadidő- és Konferencia Központ",
+      "price": "Nem ismert",
+      "url": "https://spotlive.hu/eloado/2146-kovacs-andras-peter",
+      "status": "ellenőrizendő",
+      "new": false,
+      "note": "Hat hónapon túli programgyűjtő-találat; személyes szereplés és jegyadat ellenőrizendő."
+    },
     {
       "date": "2027-09-09",
       "time": "",
